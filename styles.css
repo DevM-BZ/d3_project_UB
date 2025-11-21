@@ -1,0 +1,42 @@
+/* Basic styles for the page */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f9fafb;
+  color: #333;
+}
+h1 {
+  text-align: center;
+  font-size: 1.6em;
+  margin-bottom: 10px;
+}
+/* Container to center the SVG and constrain its width */
+.chart-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+/* Tooltip styling */
+.tooltip {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  pointer-events: none;
+  font-size: 12px;
+  opacity: 0;
+}
+/* Style for the line and data points */
+.line {
+  fill: none;
+  stroke: steelblue;
+  stroke-width: 2px;
+}
+.dot {
+  fill: steelblue;
+}
+.axis-label {
+  font-size: 12px;
+}
+
